@@ -1,7 +1,7 @@
 # Sales_Data_Analysis
 Overview
 
-This project demonstrates end-to-end Sales Data Analysis by combining Pandas, SQL, Power BI, and Tableau.
+This project demonstrates end-to-end Sales Data Analysis by combining Pandas, SQL, Power BI.
 The main objectives were:
 
 To preprocess and structure the sales dataset using Python
